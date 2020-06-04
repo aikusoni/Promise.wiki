@@ -1,6 +1,7 @@
 * JAVA Promise
 
 usage :     
+`
 Promise.begin("Hello")     
 .onThen((p, i) -{     
     p.resolve((String)i + ", "); // "Hello, "     
@@ -17,3 +18,4 @@ Promise.begin("Hello")
 .onCatch((error) -{     
     System.out.println("" + error.toString());     
 });     
+`
