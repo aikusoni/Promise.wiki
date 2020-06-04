@@ -1,6 +1,7 @@
 * JAVA Promise
 
 usage :
+***
 > Promise.begin("Hello")
 > .onThen((p, i) -> {
 >     p.resolve((String)i + ", "); // "Hello, "
@@ -15,7 +16,5 @@ usage :
 >     p.reject(new Exception((String)i));
 > })
 > .onCatch((error) -> {
-***
-
 >     System.out.println("" + error.toString());
 > });
