@@ -2,7 +2,7 @@
 
 usage :
 `
-Promise.begin("Hello")```
+Promise.begin("Hello")
 .onThen((p, i) -{
     p.resolve((String)i + ", "); // "Hello, "
 })
